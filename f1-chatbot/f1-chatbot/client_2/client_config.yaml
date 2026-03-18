@@ -1,0 +1,20 @@
+# Identify this client
+client_id: "client_2"
+
+# Paths
+global_model_path: "../shared/global_model.h5"
+vocab_path: "../base/vocab.txt"
+data_path: "./computer.csv"      # <-- you already placed this file here
+updates_dir: "../server/updates" # shared folder clients can write to
+
+# Training
+max_len: 64
+batch_size: 16
+epochs: 1
+learning_rate: 0.001
+fedprox_mu: 0.0    # >0 enables FedProx proximal regularization
+
+# Secure aggregation (toy)
+secure_aggregation: true
+round_clients_file: "../server/round_clients.txt"
+mask_base_seed: 0

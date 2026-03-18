@@ -1,0 +1,7 @@
+global_model_in: "../shared/global_model.h5"
+models_out_dir: "./models"
+updates_dir: "./updates"
+round_clients_file: "./round_clients.txt"
+
+method: "fedavg"   # server side identical for FedAvg/FedProx
+max_len: 64
